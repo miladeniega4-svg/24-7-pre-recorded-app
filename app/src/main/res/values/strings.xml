@@ -1,0 +1,27 @@
+<resources>
+    <string name="app_name">24/7 Live</string>
+    <string name="notification_channel_live_name">Live Broadcast Service</string>
+    <string name="notification_channel_live_desc">Shows active 24/7 dual Facebook RTMP live streaming status</string>
+    <string name="notification_channel_schedule_name">Scheduled Broadcasts</string>
+    <string name="notification_channel_schedule_desc">Reminders before your scheduled live broadcasts begin</string>
+    <string name="default_facebook_rtmp_url">rtmps://live-api-s.facebook.com:443/rtmp/</string>
+    <string name="default_ticker_text">LIVE 24/7 • Welcome to our broadcast! Stay tuned and share the stream.</string>
+    <string name="new_year_ticker_text">HAPPY NEW YEAR! Thank you for celebrating live with us!</string>
+    <string name="cd_app_logo">24/7 Pre Recorded Live Streaming logo</string>
+    <string name="cd_back">Navigate back</string>
+    <string name="cd_settings">Open Settings</string>
+    <string name="cd_rtmp_setup">Open Facebook Dual RTMP Setup</string>
+    <string name="cd_live_monitor">Open Live Monitor</string>
+    <string name="cd_paste_clipboard">Paste link from clipboard</string>
+    <string name="cd_copy_source">Copy source link</string>
+    <string name="cd_open_source">Open source link</string>
+    <string name="cd_edit_source">Edit source link</string>
+    <string name="cd_delete_item">Delete item</string>
+    <string name="cd_toggle_visibility">Toggle stream key visibility</string>
+    <string name="cd_move_up">Move clip up</string>
+    <string name="cd_move_down">Move clip down</string>
+    <string name="cd_pick_video">Pick video from device</string>
+    <string name="cd_pick_logo">Pick overlay logo image</string>
+    <string name="cd_pick_audio">Pick background music</string>
+    <string name="cd_preview_play">Play or pause preview</string>
+</resources>

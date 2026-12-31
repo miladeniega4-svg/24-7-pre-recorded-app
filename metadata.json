@@ -1,0 +1,6 @@
+{
+  "name": "24/7 Live",
+  "description": "24/7 pre-recorded live video studio for Android with YouTube/MP4/M3U8/RTMP source linking, live overlays, scrolling ticker, New Year countdown, scheduling, and dual Facebook RTMP streaming.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
